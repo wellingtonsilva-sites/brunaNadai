@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dra. Bruna de Nadai | Escolha a versão do site</title>
+  <!-- Página de apresentação das duas propostas. Quando a cliente escolher,
+       publique só a pasta da versão escolhida na raiz do domínio.
+       As duas versões são geradas por _build/bn/build.py. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="versao-1/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="versao-1/favicon.svg" sizes="any" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Outfit:wght@600;700&family=Manrope:wght@400;600;700&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+    body { min-height: 100svh; display: grid; place-items: center; padding: 3rem 1.25rem; background: radial-gradient(50rem 32rem at 50% 0%, rgb(42 86 150 / .55), transparent 70%), linear-gradient(160deg, #12305c, #0a1a35); color: #eef2f8; font-family: "Manrope", system-ui, sans-serif; }
+    main { width: min(100%, 60rem); text-align: center; }
+    .mark { display: block; width: 9.5rem; height: auto; margin-inline: auto; }
+    h1 { margin-top: 1.25rem; font: 600 clamp(2rem, 5vw, 3rem)/1.08 "Playfair Display", Georgia, serif; }
+    h1 em { color: #e9cd8f; font-weight: 500; }
+    .lead { max-width: 46ch; margin: 1rem auto 0; color: #c4cee0; line-height: 1.6; }
+    ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2.5rem; padding: 0; list-style: none; }
+    a { position: relative; display: flex; flex-direction: column; gap: .6rem; height: 100%; overflow: hidden; padding: 1.75rem; color: inherit; text-align: left; text-decoration: none; transition: transform 250ms cubic-bezier(.23, 1, .32, 1); }
+    a > * { position: relative; }
+    a:focus-visible { outline: 3px solid #e9cd8f; outline-offset: 3px; }
+    a:active { transform: scale(.98); }
+    .v1 { border-top: 3px solid #c9a24e; background: #faf7f1; color: #0d2142; }
+    .v1::before { content: ""; position: absolute; top: 1rem; right: 1rem; width: 4.5rem; height: 4.5rem; border: 1px solid #c9a24e; transform: translate(.5rem, -.5rem); }
+    .v2 { border-radius: 1.5rem; background: #fff; color: #0b1d3a; }
+    .v2::before { content: ""; position: absolute; top: -2.5rem; right: -2.5rem; width: 8rem; height: 8rem; border-radius: 50%; background: radial-gradient(circle, rgb(44 100 181 / .25), transparent 70%); }
+    .swatches { display: flex; gap: .4rem; }
+    .swatches span { width: 1.4rem; aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); }
+    .tag { font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; opacity: .65; }
+    .v1 strong { font: 600 1.7rem/1.15 "Playfair Display", Georgia, serif; }
+    .v1 strong em { color: #86661f; font-weight: 500; }
+    .v2 strong { font: 700 1.7rem/1.15 "Outfit", system-ui, sans-serif; letter-spacing: -.02em; }
+    .v2 strong span { color: #1f4f96; }
+    .desc { font-size: .92rem; line-height: 1.55; opacity: .8; }
+    .go { margin-top: auto; padding-top: .6rem; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .v1 .go { color: #86661f; }
+    .v2 .go { color: #1f4f96; }
+    @media (hover: hover) and (pointer: fine) { a:hover { transform: translateY(-4px); } }
+    @media (max-width: 40rem) { ul { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { a { transition: none; } a:hover, a:active { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="mark" src="versao-1/assets/monograma-claro.svg" width="394" height="240" alt="">
+    <h1>Bruna de Nadai, <em>Advogada do Consumidor</em></h1>
+    <p class="lead">Duas propostas de site para a Dra. Bruna, com o mesmo conteúdo. Abra cada uma e escolha a que mais combina com ela.</p>
+    <ul>
+      <li>
+        <a class="v1" href="versao-1/index.html">
+          <span class="swatches" aria-hidden="true"><span style="background:#faf7f1"></span><span style="background:#0d2142"></span><span style="background:#c9a24e"></span></span>
+          <span class="tag">Versão 1</span>
+          <strong>Clássica e <em>sóbria</em></strong>
+          <span class="desc">Hero azul-marinho com título serifado e frase em itálico, molduras com fio dourado, lista numerada com números vazados e dúvidas em duas colunas.</span>
+          <span class="go">Ver versão 1 →</span>
+        </a>
+      </li>
+      <li>
+        <a class="v2" href="versao-2/index.html">
+          <span class="swatches" aria-hidden="true"><span style="background:#f3f6fb"></span><span style="background:#1f4f96"></span><span style="background:#c9a24e"></span></span>
+          <span class="tag">Versão 2</span>
+          <strong>Moderna e <span>acolhedora</span></strong>
+          <span class="desc">Título grande com a foto em arco e cartões flutuantes, abas para escolher o tipo de problema, etapas ligadas por uma linha e faixa de contato.</span>
+          <span class="go">Ver versão 2 →</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

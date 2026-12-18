@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 240" width="394" height="240" role="img" aria-label="Bruna de Nadai Alves Advocacia">
+<defs>
+  <linearGradient id="azul" x2=".22" y2="1">
+    <stop stop-color="#0d2142"/>
+    <stop offset=".37" stop-color="#214677"/>
+    <stop offset=".69" stop-color="#132f5c"/>
+    <stop offset="1" stop-color="#0a1a35"/>
+  </linearGradient>
+  <linearGradient id="ouro" x2=".24" y2="1">
+    <stop stop-color="#b2813d"/>
+    <stop offset=".22" stop-color="#f6d799"/>
+    <stop offset=".38" stop-color="#ffe6af"/>
+    <stop offset=".62" stop-color="#b48239"/>
+    <stop offset=".84" stop-color="#e3b96f"/>
+    <stop offset="1" stop-color="#f6dca5"/>
+  </linearGradient>
+  <linearGradient id="capitel" x2="0" y2="1">
+    <stop stop-color="#a57432"/>
+    <stop offset=".28" stop-color="#f6d89b"/>
+    <stop offset=".67" stop-color="#c79449"/>
+    <stop offset="1" stop-color="#8c5d23"/>
+  </linearGradient>
+  <linearGradient id="fuste" x2=".23" y2="1">
+    <stop stop-color="#936021"/>
+    <stop offset=".15" stop-color="#cca15a"/>
+    <stop offset=".36" stop-color="#f5d48f"/>
+    <stop offset=".63" stop-color="#ac7734"/>
+    <stop offset=".81" stop-color="#916329"/>
+    <stop offset="1" stop-color="#d6a955"/>
+  </linearGradient>
+</defs>
+<g fill="url(#azul)">
+  <path fill-rule="evenodd" d="M4 6H94C139 6 166 23 166 60C166 86 148 104 118 111C153 117 174 136 174 170C174 210 144 234 94 234H4V226C27 225 31 220 31 201V39C31 20 27 15 4 14ZM73 21V105H87C113 105 125 89 125 62C125 34 109 19 84 19Q77 19 73 21ZM73 119V200C73 216 77 221 93 221C118 221 131 203 131 171C131 139 117 119 86 119Z"/>
+  <path d="M196.15 12H245.08L345 159V44C345 20 340 15 316 14V6H390V14C368 15 362 20 362 44V236H351Z"/>
+</g>
+<g>
+  <path fill="url(#capitel)" d="M154 6H258V11Q258 19 250 19H162Q154 19 154 11ZM166 22H246L239 33H173ZM177 36H235L232 45H180Z"/>
+  <path fill="url(#fuste)" d="M185 48H196V203H183ZM200 48H212L213 203H199ZM216 48H227L229 203H217Z"/>
+  <path fill="url(#capitel)" d="M180 206H232L238 217H174ZM169 220H243Q249 220 249 227V234H163V227Q163 220 169 220Z"/>
+</g>
+<g fill="#986c21" transform="translate(123 16) scale(.95)">
+  <path d="M158 140 164 149 161 157 162 209Q162 217 171 218V222H145V218Q154 217 154 209L155 157 152 149Z"/>
+  <path fill="none" stroke="#986c21" stroke-width="5" stroke-linecap="round" d="M135 168Q146 161 158 163Q170 161 181 168"/>
+  <path fill="none" stroke="#986c21" stroke-width="3.7" stroke-linejoin="round" d="M127 191 137 167 147 191M169 191 179 167 189 191"/>
+  <path d="M124 190H150C147 205 127 205 124 190ZM166 190H192C189 205 169 205 166 190Z"/>
+</g>
+</svg>
